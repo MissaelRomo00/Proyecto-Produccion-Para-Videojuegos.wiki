@@ -1,0 +1,8 @@
+Bienvenidos al Proyecto-Producción-Para-Videojuegos wiki!
+
+**09 de mayo del 2022**
+
+Hoy nos reunimos en clase a definir en clase los roles y que vamos a necesitar, somos 4 personas encargadas de un proyecto para producción de videojuegos el cual llevara el nombre de 3R, consiste en separar la basura en su correspondido bote, escogimos este, por lo mismo de que tenemos que abarcar dos proyectos. Uno de una problemática y el otro de como organizar la creación de un video juego, así que decidimos matar dos pájaros de un tiro. 
+
+Roles: José Missael Martínez Romo(programador), Juan Pablo Padilla Mora(diseñador de arte), Carlos Ernesto Hernández Medina(diseñador de nivel) y César Iván Martínez Villalobos(productor de audio) y por supuesto me encargare de subir los avances que se vayan haciendo aquí en la WIKI de Github.
+
